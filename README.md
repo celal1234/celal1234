@@ -8,7 +8,6 @@
 <p align="center">
   <a href="mailto:celal.baltaciii@gmail.com"><img src="https://img.shields.io/badge/Email-celal.baltaciii%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Celal%20Baltac%C4%B1-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
-  <a href="https://nisdekor.com"><img src="https://img.shields.io/badge/Live-nisdekor.com-2E7D32?style=flat&logo=googlechrome&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Location-Istanbul%20%C2%B7%20open%20to%20-555?style=flat"/>
 </p>
 
@@ -20,7 +19,7 @@ I sit between the business and the code. For most of my career I built and desig
 
 Since late 2025 I run **Seranx Software**, where I take my own products from idea to production alone: analysis → design (Figma) → development → testing → release, using **AI-assisted development** as my daily workflow.
 
-- 🔭 **Building now:** an AI-powered furniture configurator for a real workshop ([nisdekor.com](https://nisdekor.com))
+- 🔭 **Building now:** an AI-powered furniture configurator for a real workshop.
 - 🧠 **Focus:** turning business requirements into working software, fast — with AI agents in the loop
 - 💼 **Open to:** Senior BA / Project Manager / Solution Designer roles (Istanbul, remote, or relocation to Dubai)
 - 🇹🇷 Türkçe: Telekom sektöründe 9+ yıl iş analizi, çözüm tasarımı ve yazılım geliştirme; bugün kendi ürünlerimi yapay zekâ destekli geliştirme ile uçtan uca üretiyorum.
