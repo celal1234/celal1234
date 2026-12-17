@@ -9,7 +9,7 @@
   <a href="mailto:celal.baltaciii@gmail.com"><img src="https://img.shields.io/badge/Email-celal.baltaciii%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Celal%20Baltac%C4%B1-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
   <a href="https://nisdekor.com"><img src="https://img.shields.io/badge/Live-nisdekor.com-2E7D32?style=flat&logo=googlechrome&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Location-Istanbul%20%C2%B7%20open%20to%20Dubai-555?style=flat"/>
+  <img src="https://img.shields.io/badge/Location-Istanbul%20%C2%B7%20open%20to%20-555?style=flat"/>
 </p>
 
 ---
@@ -31,11 +31,8 @@ Since late 2025 I run **Seranx Software**, where I take my own products from ide
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
-| **nişdekor — AI Furniture Configurator** | Made-to-measure wardrobes, TV units and shoe cabinets: rule engine + real-time pricing; approved designs auto-generate **DXF files, cutting lists, sheet calculations and PDFs**. Role-based admin/staff panel with **3D preview** (animated doors/drawers, exploded view). | BRD · Figma design system · Coolify | 🟢 Ongoing · [nisdekor.com](https://nisdekor.com) · source private |
+| **AI Furniture Configurator** | Made-to-measure wardrobes, TV units and shoe cabinets: rule engine + real-time pricing; approved designs auto-generate **DXF files, cutting lists, sheet calculations and PDFs**. Role-based admin/staff panel with **3D preview** (animated doors/drawers, exploded view). | BRD · Figma design system · Coolify | 🟢 Ongoing ·|
 | **Dance School Management App** | Web & mobile-responsive app with separate admin and student portals: accounts, enrollment, schedules, attendance, colour-coded payment reminders. | React · Firebase Auth · Firestore | ✅ 2026 · source private |
-| **Custom MCP servers for Claude Desktop** | MCP servers connected to Claude Desktop for **YouTube channel management** and **browser automation**. | MCP · Claude Desktop | ✅ In daily use |
-| **AI Style Advisor for Shopify** | Claude API–powered chatbot giving style recommendations to shoppers of a boutique clothing store. | Claude API · Shopify | ✅ Delivered |
-| [**ai-job-search**](https://github.com/celal1234/ai-job-search) | AI-assisted job search tooling. | — | Public |
 | [**demo_chatbot**](https://github.com/celal1234/demo_chatbot) | Chatbot demo. | — | Public |
 
 > Several products are client or commercial work and their source is private. Screenshots, architecture notes and demos are available on request.
@@ -72,7 +69,7 @@ Since late 2025 I run **Seranx Software**, where I take my own products from ide
 ## 🗺️ Career at a glance
 
 ```text
-2025 ─ now   Founder, Project Manager & Developer ......... Seranx Software
+2025 ─ now   Project Manager & Developer ..................
 2024 ─ 2025  Solution Designer (Vodafone CRM) ............. Kafein Technology Solutions
 2023 ─ 2024  Senior Java Developer (Vodafone IVR) ......... Kafein Technology Solutions
 2022 ─ 2023  Senior Product Manager ....................... Turkcell Global Bilgi
