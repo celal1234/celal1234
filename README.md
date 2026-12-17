@@ -21,7 +21,7 @@ Since late 2025 I run **Seranx Software**, where I take my own products from ide
 
 - 🔭 **Building now:** an AI-powered furniture configurator for a real workshop.
 - 🧠 **Focus:** turning business requirements into working software, fast — with AI agents in the loop
-- 💼 **Open to:** Senior BA / Project Manager / Solution Designer roles (Istanbul, remote, or relocation to Dubai)
+- 💼 **Open to:** Senior BA / Project Manager / Solution Designer roles (Istanbul)
 - 🇹🇷 Türkçe: Telekom sektöründe 9+ yıl iş analizi, çözüm tasarımı ve yazılım geliştirme; bugün kendi ürünlerimi yapay zekâ destekli geliştirme ile uçtan uca üretiyorum.
 
 ---
